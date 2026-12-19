@@ -1,0 +1,13 @@
+# VisionFall - Python dependencies (Windows 11, Python 3.11, CPU only)
+#
+# Install order matters: mediapipe first (it pulls its own OpenCV build),
+# then verify with `pip show opencv-contrib-python opencv-python`.
+# Do NOT add a separate opencv-python pin unless mediapipe did not
+# already provide cv2 - installing both can conflict.
+
+mediapipe==1.2.0
+numpy
+pytest
+fastapi
+uvicorn[standard]
+websockets

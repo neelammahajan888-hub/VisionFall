@@ -1,0 +1,12 @@
+{
+  "camera_index": 0,
+  "camera_backend": "dshow",
+  "frame_width": 640,
+  "frame_height": 480,
+  "roi_x": 0,
+  "roi_y": 91,
+  "roi_width": 633,
+  "roi_height": 383,
+  "calibrated_at": "2026-10-31T18:57:09+00:00",
+  "config_version": "1.0"
+}

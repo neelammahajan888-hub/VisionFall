@@ -1,0 +1,13 @@
+{
+  "_comment": "EXAMPLE ONLY - do not edit as real configuration. Run scripts/04_calibration_roi.py to generate config/camera_config.json from your actual webcam.",
+  "camera_index": 0,
+  "camera_backend": "dshow",
+  "frame_width": 640,
+  "frame_height": 480,
+  "roi_x": 160,
+  "roi_y": 60,
+  "roi_width": 320,
+  "roi_height": 400,
+  "calibrated_at": "2026-10-31T00:00:00+00:00",
+  "config_version": "1.0"
+}
