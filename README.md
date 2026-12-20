@@ -1,4 +1,4 @@
-# VisionFall — Phase 3 + Phase 4B Movement and Fall Detection
+# VisionFall — Movement and Fall Detection
 
 Windows 11 / Python 3.11 project. This release preserves the Phase 3 Classifier
 Fix and adds the Phase 4 movement tracker. See `PHASE3_UPDATE_NOTES.md`,
